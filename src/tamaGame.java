@@ -3,10 +3,15 @@ import java.util.Random;
 import java.util.Scanner;
 
 /**
+ * @Author Elizabeth Sutherland
+ */
+
+/**
  * Executes one round of the tamaGame. Allows user to name their cat, and repeatedly asks them to answer
  * multiplication questions, incrementing stats if they answer correctly. At times, a calamity will be imposed,
  * causing the cat's stats to decrease. When all stats equal 5, the game is over and the player has won.
  */
+
 public class tamaGame {
     public static void main (String[] args) {
         Random rand = new Random();
